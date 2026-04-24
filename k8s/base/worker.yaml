@@ -27,7 +27,7 @@ spec:
       terminationGracePeriodSeconds: 60   # allow in-flight tasks to finish
       containers:
         - name: worker
-          image: DOCKER_HUB_USERNAME/taskforge-worker:latest   # replaced by CI
+          image: nginx   # replaced by CI
           envFrom:
             - configMapRef:
                 name: taskforge-config

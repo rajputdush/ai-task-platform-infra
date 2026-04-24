@@ -8,7 +8,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/YOUR_ORG/taskforge-infra   # update this
+    repoURL: https://github.com/rajputdush/ai-task-platform-infra   # update this
     targetRevision: main
     path: k8s/overlays/production
   destination:
@@ -40,7 +40,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/YOUR_ORG/taskforge-infra
+    repoURL: https://github.com/rajputdush/ai-task-platform-infra
     targetRevision: develop
     path: k8s/overlays/staging
   destination:

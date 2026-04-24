@@ -26,7 +26,7 @@ spec:
         runAsNonRoot: true
       containers:
         - name: backend
-          image: DOCKER_HUB_USERNAME/taskforge-backend:latest   # replaced by CI
+          image: nginx
           ports:
             - containerPort: 5000
           envFrom:
