@@ -27,7 +27,7 @@ spec:
       terminationGracePeriodSeconds: 60   # allow in-flight tasks to finish
       containers:
         - name: worker
-          image: nginx   # replaced by CI
+          image: dushyantrajput402/worker:latest   # replaced by CI
           envFrom:
             - configMapRef:
                 name: taskforge-config
